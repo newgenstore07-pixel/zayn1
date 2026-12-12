@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAYN BURGER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-beige: #D6CFC2;
+      --bg-card: #E5DFD3;
+      --terracotta: #C88A73;
+      --terracotta-shadow: #8C513B;
+      --brick-red: #9B2C24;
+      --brick-dark: #7A201A;
+      --text-dark: #2C1E1B;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-beige);
+      color: var(--text-dark);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      width: 100%;
+      max-width: 420px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 12px 30px rgba(44, 30, 27, 0.14);
+      border: 2px solid var(--terracotta);
+      text-align: center;
+    }
+
+    /* شريط المربعات المتعاكسة العلوي والسفلي */
+    .checkered-border {
+      height: 24px;
+      width: 100%;
+      background-color: var(--bg-beige);
+      background-image:
+        linear-gradient(45deg, var(--brick-red) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--brick-red) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--brick-red) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--brick-red) 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+    }
+
+    .content {
+      padding: 36px 24px;
+    }
+
+    .logo-container {
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .logo-svg {
+      width: 100%;
+      max-width: 270px;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 4px 8px rgba(44, 30, 27, 0.12));
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      margin-bottom: 28px;
+      font-weight: 700;
+      opacity: 0.9;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-decoration: none;
+      padding: 15px 20px;
+      border-radius: 14px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-google {
+      background-color: var(--brick-red);
+      color: #FFFDF9;
+      box-shadow: 0 4px 12px rgba(155, 44, 36, 0.25);
+    }
+
+    .btn-google:hover {
+      background-color: var(--brick-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-instagram {
+      background-color: var(--terracotta);
+      color: #FFFDF9;
+      box-shadow: 0 4px 12px rgba(200, 138, 115, 0.35);
+    }
+
+    .btn-instagram:hover {
+      background-color: #B6765F;
+      transform: translateY(-2px);
+    }
+
+    .btn svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .footer-note {
+      margin-top: 24px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--brick-red);
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="checkered-border"></div>
+
+    <div class="content">
+      <div class="logo-container">
+        <!-- لوجو Zayn مدمج مباشرة باللون التيراكوتا -->
+        <svg class="logo-svg" viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" aria-label="Zayn">
+          <!-- طبقة الظل ثلاثي الأبعاد -->
+          <g fill="none" stroke="#8C513B" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" transform="translate(-5, 6)">
+            <path d="M 110 52 C 165 36, 235 24, 282 22 C 232 68, 135 128, 72 166 C 145 152, 238 142, 335 142" />
+            <path d="M 285 110 C 260 105, 240 124, 244 139 C 248 150, 272 142, 286 122 L 284 143" />
+            <path d="M 314 114 L 312 138 C 312 146, 326 144, 344 116 L 282 204" />
+            <path d="M 366 116 L 360 144 C 374 122, 392 110, 404 114 C 412 118, 402 136, 408 143 C 416 150, 468 138, 535 135" />
+          </g>
+          <!-- الطبقة الرئيسية للوجو بلون التيراكوتا -->
+          <g fill="none" stroke="#C88A73" stroke-width="19" stroke-linecap="round" stroke-linejoin="round">
+            <!-- حرف Z -->
+            <path d="M 110 52 C 165 36, 235 24, 282 22 C 232 68, 135 128, 72 166 C 145 152, 238 142, 335 142" />
+            <!-- حرف a -->
+            <path d="M 285 110 C 260 105, 240 124, 244 139 C 248 150, 272 142, 286 122 L 284 143" />
+            <!-- حرف y -->
+            <path d="M 314 114 L 312 138 C 312 146, 326 144, 344 116 L 282 204" />
+            <!-- حرف n مع الامتداد -->
+            <path d="M 366 116 L 360 144 C 374 122, 392 110, 404 114 C 412 118, 402 136, 408 143 C 416 150, 468 138, 535 135" />
+          </g>
+          <!-- لمعة خفيفة تعطي نفس إحساس الإضاءة -->
+          <g fill="none" stroke="#DFAC98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
+            <path d="M 114 48 C 168 32, 234 21, 276 20 C 228 65, 134 124, 78 161 C 148 148, 238 138, 330 138" />
+            <path d="M 283 107 C 262 103, 244 120, 247 134" />
+            <path d="M 342 115 L 284 198" />
+            <path d="M 412 140 C 424 145, 472 134, 530 132" />
+          </g>
+        </svg>
+      </div>
+
+      <p class="subtitle">مرحباً بكم في ZAYN BURGER — شاركنا رأيك وتابع جديدنا</p>
+
+      <div class="links">
+        <!-- رابط جوجل ريفيو -->
+        <a href="https://www.google.com/maps/place/ZAYN+BURGER/@30.3969734,-9.5483318,21z/data=!4m16!1m7!3m6!1s0xdb3b7c7d205ca01:0x8cef2b45888af979!2sZAYN+BURGER!8m2!3d30.3969734!4d-9.5484687!16s%2Fg%2F11z_j78fz5!3m7!1s0xdb3b7c7d205ca01:0x8cef2b45888af979!8m2!3d30.3969734!4d-9.5484687!9m1!1b1!16s%2Fg%2F11z_j78fz5" target="_blank" rel="noopener noreferrer" class="btn btn-google">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+          <span>قيم تجربتك على Google</span>
+        </a>
+
+        <!-- رابط إنستغرام -->
+        <a href="https://www.instagram.com/zayn.burger" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+          <svg viewBox="0 0 24 24">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+          <span>تابعنا على Instagram</span>
+        </a>
+      </div>
+
+      <p class="footer-note">ZAYN BURGER</p>
+    </div>
+
+    <div class="checkered-border"></div>
+  </div>
+
+</body>
+</html>
